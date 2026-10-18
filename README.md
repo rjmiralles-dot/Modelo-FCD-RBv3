@@ -1,1 +1,1 @@
-Version cuantizada de modelo gravitatorio bsasado en dipolos fermion-antifermion en branas separadas 
+Version cuantizada de modelo gravitatorio basado en dipolos fermion-antifermion en branas separadas 
